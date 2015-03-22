@@ -4,4 +4,4 @@ The project was started only a few weeks ago so the Human Interface is a bit bar
 
 In the [[page HowTo|Howto]] you will learn all jpasswd basics.
 
-The Downloads page will provide the last versions of the tool.
+The [[Downloads page|Download]] will provide the last versions of the tool.
