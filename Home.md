@@ -1,6 +1,6 @@
-This is an open source alternative to application such as onepassword, safeincloud ...
+jpasswd is a java fx open source alternative to application such as onepassword, safeincloud ... Your passwords will be secured as they are stored encrypted (both on your hard drive and on the optional cloud system).
 
-The project was started only a few weeks ago so the Human Interface is a bit bare but the product is already fully functional. Yet, it is possible to synchronize your password protected database in your google drive. Synchronization with microsoft one drive coming soon. Yet no integration with your browser, but a google chrome extension is in the pipe.
+Using a cloud account is optional, but with such an account you will be able to use jpasswd on all your computers : changes mad on one computer will be synced on all your devices. Yet, we only support google drive. Synchronization with microsoft "one drive" coming soon. Yet no integration with your browser, but a google chrome extension is in the pipe.
 
 In the [[page HowTo|Howto]] you will learn all jpasswd basics.
 
