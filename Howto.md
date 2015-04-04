@@ -3,7 +3,7 @@ To launch this jar you just need to install java 8 and to execute the jar as it 
 
 `java -jar <path to the jar>`
 
-You can download jars in this page Downloads.
+You can download jars in the [[download page|Download]].
 
 #How does it work
 When you start the tool you are asked for a password. This password will be used to encrypt all your datas. Without this password you will not be able to access to your password anymore. So please don't forget it !
