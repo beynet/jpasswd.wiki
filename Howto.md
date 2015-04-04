@@ -1,7 +1,8 @@
 # Launch it
 To launch this jar you just need to install java 8 and to execute the jar as it :
 
-   java -jar <path to the jar>
+`java -jar <path to the jar>`
+
 You can download jars in this page Downloads.
 
 #How does it work
