@@ -6,4 +6,4 @@ In the [[page HowTo|Howto]] you will learn all jpasswd basics.
 
 The [[Downloads page|Download]] will provide the last versions of the tool.
 
-To look at the actual look and fill see this picture ![](https://drive.google.com/file/d/0B_HDLlVbF8BpV2FJaTEyTXNJSVk/view?usp=sharing)
+To look at the actual look and fill see this picture ![](http://i.imgur.com/A6Nk3MY.png)
